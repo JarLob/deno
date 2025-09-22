@@ -5,7 +5,7 @@
 const prTitle = Deno.args[0];
 
 if (prTitle == null) {
-  Deno.exit(0); // not a PR
+  Deno.exit(-1); // not a PR
 }
 
 console.log("PR title:", prTitle);
